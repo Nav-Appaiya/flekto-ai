@@ -9,7 +9,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/vercel": "^8.2.11",
+    "@astrojs/vercel": "^12.0.1",
     "astro": "^5.14.0",
     "qrcode": "^1.5.4"
   }
